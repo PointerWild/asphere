@@ -1,0 +1,12 @@
+{
+  "logical_candidate_axes": ["X", "Z", "B", "C"],
+  "X": "VIRTUAL_RADIAL_COORDINATE; PHYSICAL_MAPPING_UNVERIFIED",
+  "Z": "VIRTUAL_SAG_COORDINATE; PHYSICAL_MAPPING_UNVERIFIED",
+  "B": "VIRTUAL_MERIDIONAL_NORMAL_ANGLE; PHYSICAL_MAPPING_BLOCKED",
+  "C": "VIRTUAL_UNWRAPPED_WORKPIECE_ROTATION; PHYSICAL_MAPPING_BLOCKED",
+  "tool_spindle": "INDEPENDENT_VIRTUAL_SPINDLE_STATE; PHYSICAL_CONTROL_CHANNEL_UNVERIFIED",
+  "gm5_native_4axis_cn": "BLOCKED",
+  "simulation_only": true,
+  "production_approved": false,
+  "allow_machine_export": false
+}

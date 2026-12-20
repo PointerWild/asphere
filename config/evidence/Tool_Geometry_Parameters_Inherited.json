@@ -1,0 +1,89 @@
+{
+  "object_id": "TOOL_CANDIDATE_SET",
+  "schema_version": "1.0",
+  "source_parameters": {
+    "tool_shape_label": {
+      "raw_value": "R2",
+      "source": "46(1).png",
+      "source_sha256": "219687d710df2cf4e1e62eaf28b12733776f5159fa102f4802bbe24687d5744f",
+      "reported_unit": "mm",
+      "evidence_status": "CUSTOMER_REPORTED",
+      "physical_interpretation": "UNRESOLVED"
+    },
+    "tool_outer_diameter": {
+      "raw_value": 3,
+      "source": "160_1796190486.png",
+      "source_sha256": "1d6531060b957ed2ca454082c4d427b7dba8e0c6fe277431645f9b8ef379f9a9",
+      "reported_unit": "NOT_SHOWN",
+      "evidence_status": "CUSTOMER_REPORTED",
+      "feature_scope": "UNRESOLVED"
+    },
+    "workface_tilt_angle": {
+      "raw_value": 45,
+      "reported_unit": "degree",
+      "source": "46(1).png",
+      "evidence_status": "CUSTOMER_REPORTED",
+      "reference_axis_or_plane": null
+    },
+    "tool_installation_angle": {
+      "raw_value": 45,
+      "reported_unit": "NOT_SHOWN_IN_TABLE",
+      "source": "160_1796190486.png",
+      "evidence_status": "CUSTOMER_REPORTED",
+      "reference_axis_or_plane": null
+    },
+    "cantilever_distance": {
+      "raw_value": 67,
+      "reported_unit": "mm",
+      "source": "46(1).png",
+      "evidence_status": "CUSTOMER_REPORTED",
+      "endpoints_and_direction": null
+    }
+  },
+  "candidate_models": [
+    {
+      "id": "TOOL-CAND-01",
+      "kind": "FULL_SPHERE",
+      "curvature_radius_mm": 2,
+      "status": "CONDITIONAL_INCOMPATIBLE_IF_OD3_MM_IS_MAXIMUM_ENVELOPE_OF_SAME_FEATURE",
+      "conditional_full_diameter_mm": 4
+    },
+    {
+      "id": "TOOL-CAND-02",
+      "kind": "SPHERICAL_CAP",
+      "curvature_radius_mm": 2,
+      "conditional_cap_chord_diameter_mm": 3,
+      "conditional_cap_sag_mm": 0.6771243444677046,
+      "conditional_sphere_center_offset_from_cap_plane_mm": 1.3228756555322954,
+      "status": "MATHEMATICALLY_FEASIBLE_UNCONFIRMED_INTERPRETATION"
+    },
+    {
+      "id": "TOOL-CAND-03",
+      "kind": "SPHERICAL_OR_CIRCULAR_ARC",
+      "curvature_radius_mm": 2,
+      "arc_sweep": null,
+      "status": "UNDETERMINED"
+    },
+    {
+      "id": "TOOL-CAND-04",
+      "kind": "ROUNDED_EDGE_OR_FILLET",
+      "local_radius_mm": 2,
+      "adjacent_faces": null,
+      "status": "UNDETERMINED"
+    }
+  ],
+  "frame": {
+    "tool_frame_id": "TOOL_FRAME",
+    "origin": null,
+    "spindle_axis": null,
+    "workface_normal": null,
+    "tool_mount_transform_to_workpiece": null,
+    "status": "BLOCKED_MISSING_TOOL_ASSEMBLY_DRAWING_AND_DATUM"
+  },
+  "safety": {
+    "physical_contact_radius_authorized": false,
+    "physical_tool_pose_authorized": false,
+    "machine_coordinate_mapping_authorized": false,
+    "production_use": false
+  }
+}

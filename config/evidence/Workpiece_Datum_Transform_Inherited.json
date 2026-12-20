@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "transform_convention": "T_A_B maps column-vector coordinates from frame B into frame A; right-handed mathematical frames; active rotations; radians; SE(3)",
+  "frames": {
+    "WORKPIECE_MATHEMATICAL_FRAME": {
+      "candidate_origin": "WORKPIECE_ASPHERE vertex at r=0, z=0 in the Step01 asphere mathematical model",
+      "candidate_z_axis": "conditional rotational symmetry axis of WORKPIECE_ASPHERE",
+      "candidate_xy_plane": "radial plane normal to candidate z axis",
+      "unit": "UNCONFIRMED_DRAWING_UNIT",
+      "status": "CONDITIONAL_MATHEMATICAL_FRAME"
+    },
+    "WORKPIECE_DRAWING_DATUM_FRAME": {
+      "datum_A_observation": "Datum A symbol appears attached to the left/rear planar face in the customer drawing",
+      "datum_B_observation": "Datum B appears associated with the Ø26 cylindrical datum feature/axis; this is a drawing interpretation, not a verified datum simulation",
+      "origin_candidate": "intersection of datum-A plane and datum-B axis, only if the datum interpretation is confirmed",
+      "axis_orientation": "candidate datum-B axis; sign and full orientation not confirmed",
+      "status": "DRAWING_INTERPRETATION_CANDIDATE"
+    },
+    "WORKPIECE_FIXTURE_FRAME": {
+      "origin": null,
+      "orientation": null,
+      "status": "BLOCKED_MISSING_FIXTURE_ASSEMBLY_DRAWING_AND_MEASUREMENT"
+    },
+    "MACHINE_FRAME": {
+      "origin": null,
+      "axis_directions": null,
+      "status": "BLOCKED_VERIFIED_PHYSICAL_TOPOLOGY_AND_FRAME"
+    }
+  },
+  "transforms": {
+    "T_DRAWING_DATUM_WORKPIECE_MATHEMATICAL": {
+      "rotation_matrix": null,
+      "translation_vector": null,
+      "unknowns": ["three translation components", "three orientation parameters", "datum simulator definition", "drawing unit and axis sign"],
+      "status": "BLOCKED_NOT_NUMERICALLY_INSTANTIATED"
+    },
+    "T_FIXTURE_WORKPIECE": {
+      "rotation_matrix": null,
+      "translation_vector": null,
+      "status": "BLOCKED"
+    },
+    "T_MACHINE_FIXTURE": {
+      "rotation_matrix": null,
+      "translation_vector": null,
+      "status": "BLOCKED"
+    },
+    "T_WORKPIECE_TOOL": {
+      "rotation_matrix": null,
+      "translation_vector": null,
+      "status": "BLOCKED_MISSING_TOOL_FRAME_AND_FIXTURE_FRAME"
+    }
+  },
+  "prohibited_inferences": [
+    "Do not convert 84.899 into a 3D vector",
+    "Do not treat 67 mm cantilever distance as the same dimension as 84.899",
+    "Do not set unknown transform translations or rotations to zero",
+    "Do not equate workpiece mathematical frame with machine frame"
+  ]
+}

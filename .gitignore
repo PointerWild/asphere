@@ -1,0 +1,57 @@
+# ==========================================
+# CUSTOMER-VSIM-001 CNC Project
+# ==========================================
+
+# JetBrains / CLion
+/.idea/
+*.iml
+
+# macOS
+.DS_Store
+._*
+
+# CMake build directories
+/build/
+/build-*/
+/build_*/
+/cmake-build-*/
+
+# Compiler outputs
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local environment
+.env
+
+# CNC simulation outputs
+/outputs/
+
+# Historical logs and reports
+/logs/
+/reports/
+
+# Historical research and customer inputs
+/research/
+/inputs/
+
+# Recovery records
+/RECOVERY_CHECKPOINT.json
+
+# Historical evidence
+/evidence/*
+
+# Preserve required NC regression fixture
+!/evidence/CFG01_fresh/
+/evidence/CFG01_fresh/*
+!/evidence/CFG01_fresh/outputs/
+/evidence/CFG01_fresh/outputs/*
+!/evidence/CFG01_fresh/outputs/CUSTOMER_VSIM_001_R02_FULL_DIAMETER_SIM_ONLY.nc
